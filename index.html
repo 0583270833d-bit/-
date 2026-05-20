@@ -1,24 +1,106 @@
-<p><i class="fas fa-route"></i> לכל חלקי הארץ</p>
-            </div>
-            <div class="feature-item">
-                <p><i class="fas fa-users"></i> 4 עד 20 מקומות</p>
-            </div>
-            <div class="feature-item">
-                <p><i class="fas fa-user-check"></i> נהגים מקצועיים</p>
-            </div>
-            <div class="feature-item">
-                <p><i class="fas fa-clock"></i> זמינות גבוהה</p>
-            </div>
-        </div>
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>דרייברים - הסעות לכל הארץ</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        }
 
-        <!-- כפתור חיוג ישיר - החלף את מספר הטלפון ב-href -->
-        <a href="tel:0585513162" class="call-btn">
-            <i class="fas fa-phone-alt"></i>
-            לחצו לחיוג והזמנה
-        </a>
+        body {
+            background-color: #1e1e24;
+            color: #f8f9fa;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            text-align: center;
+        }
 
-        <p class="footer-text">שירות מהיר ובטוח לכל מטרה</p>
-    </div>
+        .container {
+            max-width: 500px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px 20px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        h1 span {
+            color: #ffb703;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #a0a0a8;
+            margin-bottom: 30px;
+        }
+
+        .features {
+            margin-bottom: 35px;
+        }
+
+        .feature-item {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 10px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .call-btn {
+            display: block;
+            width: 100%;
+            background: #ffb703;
+            color: #1e1e24;
+            text-decoration: none;
+            padding: 18px;
+            border-radius: 50px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(255, 183, 3, 0.4);
+        }
+
+        .footer-text {
+            margin-top: 25px;
+            font-size: 0.85rem;
+            color: #707075;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>תחנת ההסעות <span>שלך</span></h1>
+        <p class="subtitle">דרייברים מקצועיים בפריסה ארצית</p>
+
+        <div class="features">
+            <div class="feature-item">📍 לכל חלקי הארץ</div>
+            <div class="feature-item">🚐 רכבים של 4 עד 20 מקומות</div>
+            <div class="feature-item">⭐ נהגים מקצועיים ואמינים</div>
+            <div class="feature-item">🕒 זמינות גבוהה מסביב לשעון</div>
+        </div>
+
+        <a href="tel:0583270833" class="call-btn">
+            📞 לחצו לחיוג והזמנה
+        </a>
+
+        <p class="footer-text">שירות מהיר ובטוח לכל מטרה</p>
+    </div>
 
 </body>
 </html>
