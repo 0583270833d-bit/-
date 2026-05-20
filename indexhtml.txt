@@ -1,0 +1,24 @@
+<p><i class="fas fa-route"></i> לכל חלקי הארץ</p>
+            </div>
+            <div class="feature-item">
+                <p><i class="fas fa-users"></i> 4 עד 20 מקומות</p>
+            </div>
+            <div class="feature-item">
+                <p><i class="fas fa-user-check"></i> נהגים מקצועיים</p>
+            </div>
+            <div class="feature-item">
+                <p><i class="fas fa-clock"></i> זמינות גבוהה</p>
+            </div>
+        </div>
+
+        <!-- כפתור חיוג ישיר - החלף את מספר הטלפון ב-href -->
+        <a href="tel:0585513162" class="call-btn">
+            <i class="fas fa-phone-alt"></i>
+            לחצו לחיוג והזמנה
+        </a>
+
+        <p class="footer-text">שירות מהיר ובטוח לכל מטרה</p>
+    </div>
+
+</body>
+</html>
